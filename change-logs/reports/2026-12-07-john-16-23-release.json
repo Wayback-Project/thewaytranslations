@@ -53,5 +53,27 @@
     "protectedBezalelMasculineReferences": true,
     "editableJohnSourceReconciled": true
   },
-  "downstreamStatus": "Website reader, downloadable EPUB, primary mobile feed, and mobile release pin must be synchronized and verified separately."
+  "downstreamStatus": "Synchronized and live-verified: canonical EPUB, production Netlify EPUB/reader/primary feed, public canonical fallback feed, and native mobile release pin. See the cross-repository integrity report for commit and checksum detail.",
+  "websiteRelease": {
+    "repository": "drafthead/waywebsitenetlify",
+    "branch": "netlify",
+    "commit": "5a3bf5997a0afa22c5d3a74137b5e22fba672c30",
+    "releaseId": "way-60e54bd150cfa7bf",
+    "contentSha256": "ccb3db18baee470cf812a5a26f979d54038e817733a4aabec941648a24a11158",
+    "contentBytes": 29814584,
+    "liveEpubSha256": "60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937"
+  },
+  "canonicalFallbackLiveVerification": {
+    "releaseId": "canonical-60e54bd150cfa7bf",
+    "contentSha256": "45198bd13e1c5a0eef3192274e554178dfa5901cbe5d4eabec074b138193f75c",
+    "contentBytes": 30156440,
+    "verifiedFrom": "https://raw.githubusercontent.com/Wayback-Project/thewaytranslations/main/current-form-documents/mobile-reader/content.json"
+  },
+  "mobileReleasePin": {
+    "repository": "drafthead/biblewithoriginalnamesMobileApp",
+    "branch": "main",
+    "commit": "ba863c13394b151a74c47ecfa6b515b56f85e8cd",
+    "contentOnly": true,
+    "nativeBinaryBuilt": false
+  }
 }
