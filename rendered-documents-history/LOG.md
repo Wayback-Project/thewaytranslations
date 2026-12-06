@@ -65,3 +65,5 @@
 - 2026-10-27_172503UTC — rib staged Scripture release; 2 verses; previous EPUB archived rendered-documents-history/2026-10-27_172503UTC/the-way-current.epub; SHA-256 5fd2cbd9544e95e69abbb6fc74d9fde16553fa42cc95b4b79d196098486757e9.
 
 - **2026-11-25_071632UTC** — Divine Consistency Check: 5 exact Exodus divine-referent corrections; prior EPUB archived at `rendered-documents-history/2026-11-25_071632UTC/the-way-current.epub`; new SHA-256 `3e15eac8b67f5579f2df8c706f9269e7533a03c80e16872adc739a7ff35c4432`.
+
+- **2026-12-06_203154UTC** — John 16:23 divine-referent consistency correction; only John 16:23 changed in the EPUB; prior EPUB archived at `rendered-documents-history/2026-12-06_203154UTC/the-way-current.epub`; new SHA-256 `60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937`.

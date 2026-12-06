@@ -1,8 +1,8 @@
 # The Way Version
 
-## Current approved Bible — November 25, 2026 (Divine Consistency Check LATEST)
+## Current approved Bible — December 7, 2026 (John 16:23 consistency update LATEST)
 
-The **current canonical whole-Bible EPUB** is `current-form-documents/the-way-current.epub`, SHA-256 `3e15eac8b67f5579f2df8c706f9269e7533a03c80e16872adc739a7ff35c4432`. The latest finite Scripture release is the **Divine Consistency Check**: five context-confirmed Exodus verses replace a masculine English pronoun only where its antecedent is unmistakably YHWH. This avoids assigning a default grammatical gender to God while preserving Yeshua's historical male pronouns and concrete male human referents. The October 28 Sovereign/prayer/Genesis-side releases remain preserved.
+The **current canonical whole-Bible EPUB** is `current-form-documents/the-way-current.epub`, SHA-256 `60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937`. The latest finite Scripture release corrects the unmistakable divine antecedent in John 16:23. The five context-confirmed Exodus verses from the November 25 Divine Consistency Check remain preserved, as do Yeshua's historical male pronouns and concrete male human referents. The October 28 Sovereign/prayer/Genesis-side releases remain preserved.
 
 The Lord's Prayer intentionally draws on Neil Douglas-Klotz's poetic Aramaic reflections but **does not assert that inner awakening, insight, unripeness, surface delusion or purpose are literal words in the ancient Syriac**. See `tools/local/2026-10-28-sovereign-prayer-side-ledger.json` and exact dated release reports in `change-logs/reports/`. The website's production reader and two downloadable EPUB copies are generated from this same canonical file; the mobile app's remote content feed uses it as its only Scripture source. Native signed offline bundles and print master/PDF editions have independent update and verification cycles.
 

@@ -127,3 +127,7 @@ Exact 9 verses across Acts, John, Matthew, Mark and Luke; new canonical SHA-256 
 ## 2026-11-25 Divine Consistency Check
 
 Five exact Exodus divine-referent consistency corrections: 14:25, 33:14, 33:19, 35:34, 35:35. Yeshua and human male pronouns remain protected; Exodus 35:34 changes only the divine first pronoun. Canonical EPUB SHA-256: `3e15eac8b67f5579f2df8c706f9269e7533a03c80e16872adc739a7ff35c4432`. See `../change-logs/reports/2026-11-25-divine-consistency-check.json`.
+
+## 2026-12-07 John 16:23 divine-referent consistency
+
+One exact verse correction: John 16:23 replaces the divine pronoun whose antecedent is “the Cosmic Parent” with the explicit title. The editable source was reconciled at John 16:23 and 16:27; John 16:27 was already correct in the canonical EPUB and was not a second Scripture change. The exact whole-Bible diff is John 16:23 only. Canonical EPUB SHA-256: `60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937`. See `../change-logs/reports/2026-12-07-john-16-23-release.json` and `../editor-notes/consistency/2026-12-07-john-16-23-release.md`.

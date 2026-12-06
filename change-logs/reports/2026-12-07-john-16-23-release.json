@@ -1,0 +1,57 @@
+{
+  "release": "John 16:23 divine-referent consistency",
+  "generatedAt": "2026-12-06T20:31:54Z",
+  "priorEpubSha256": "3e15eac8b67f5579f2df8c706f9269e7533a03c80e16872adc739a7ff35c4432",
+  "releasedEpubSha256": "60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937",
+  "changedVerseCount": 1,
+  "changedReferences": [
+    "John 16:23"
+  ],
+  "changes": [
+    {
+      "reference": "John 16:23",
+      "slug": "john",
+      "chapter": 16,
+      "verse": 23,
+      "original": "\"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, he will give it to you.",
+      "final": "\"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, the Cosmic Parent will give it to you.",
+      "rationale": "The pronoun refers to the Cosmic Parent named in the same clause. Repeating the established title removes an unintended masculine divine pronoun while preserving Yeshua's first-person reference to my name."
+    }
+  ],
+  "sourceReconciliation": [
+    {
+      "reference": "John 16:23",
+      "before": "23. \"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, he will give it to you.",
+      "after": "23. \"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, the Cosmic Parent will give it to you."
+    },
+    {
+      "reference": "John 16:27",
+      "before": "27. for the Cosmic Parent himself loves you, because you have loved me, and have believed that I came forth from Elohim.",
+      "after": "27. for the Cosmic Parent loves you, because you have loved me, and have believed that I came forth from Elohim."
+    }
+  ],
+  "archivedPriorEpub": "rendered-documents-history/2026-12-06_203154UTC/the-way-current.epub",
+  "canonicalFallback": {
+    "schemaVersion": 1,
+    "releaseId": "canonical-60e54bd150cfa7bf",
+    "canonicalEpubSha256": "60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937",
+    "generatedAt": "2026-12-06T20:31:54Z",
+    "contentSha256": "45198bd13e1c5a0eef3192274e554178dfa5901cbe5d4eabec074b138193f75c",
+    "contentBytes": 30156440,
+    "contentUrl": "https://raw.githubusercontent.com/Wayback-Project/thewaytranslations/main/current-form-documents/mobile-reader/content.json",
+    "source": "canonical-github-fallback",
+    "bookCount": 66,
+    "chapterCount": 1189,
+    "verseSearchCount": 31102
+  },
+  "qa": {
+    "exactWholeBibleDiff": true,
+    "onlyJohnEpubMemberChanged": true,
+    "verseRecords": 31102,
+    "epubZipXmlLinks": "pass",
+    "protectedYeshuaMasculineReference": true,
+    "protectedBezalelMasculineReferences": true,
+    "editableJohnSourceReconciled": true
+  },
+  "downstreamStatus": "Website reader, downloadable EPUB, primary mobile feed, and mobile release pin must be synchronized and verified separately."
+}

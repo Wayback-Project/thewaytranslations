@@ -1,0 +1,32 @@
+{
+  "status": "authorized exact finite release",
+  "release": "John 16:23 divine-referent consistency",
+  "baselineSha256": "3e15eac8b67f5579f2df8c706f9269e7533a03c80e16872adc739a7ff35c4432",
+  "rows": [
+    {
+      "reference": "John 16:23",
+      "slug": "john",
+      "chapter": 16,
+      "verse": 23,
+      "original": "\"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, he will give it to you.",
+      "final": "\"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, the Cosmic Parent will give it to you.",
+      "rationale": "The pronoun refers to the Cosmic Parent named in the same clause. Repeating the established title removes an unintended masculine divine pronoun while preserving Yeshua's first-person reference to my name."
+    }
+  ],
+  "sourceReconciliation": [
+    {
+      "reference": "John 16:23",
+      "before": "23. \"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, he will give it to you.",
+      "after": "23. \"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, the Cosmic Parent will give it to you."
+    },
+    {
+      "reference": "John 16:27",
+      "before": "27. for the Cosmic Parent himself loves you, because you have loved me, and have believed that I came forth from Elohim.",
+      "after": "27. for the Cosmic Parent loves you, because you have loved me, and have believed that I came forth from Elohim."
+    }
+  ],
+  "protectedReferences": [
+    "John 11:35 Yeshua remains masculine.",
+    "Exodus 35:34 masculine references to Bezalel remain unchanged."
+  ]
+}
