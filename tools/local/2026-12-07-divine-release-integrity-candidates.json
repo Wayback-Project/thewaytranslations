@@ -1,0 +1,26 @@
+{
+  "status": "proposal/hold",
+  "canonicalBaselineSha256": "3e15eac8b67f5579f2df8c706f9269e7533a03c80e16872adc739a7ff35c4432",
+  "scope": "exact new John 16:23 candidate plus stale editable source discrepancy",
+  "candidates": [
+    {
+      "reference": "John 16:23",
+      "book": "john",
+      "chapter": 16,
+      "verse": 23,
+      "before": "\"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, he will give it to you.",
+      "after": "\"In that day you will ask me no questions. Most certainly I tell you, whatever you may seek of the Cosmic Parent in the living authority and presence of my name, the Cosmic Parent will give it to you.",
+      "rationale": "Cosmic Parent is unmistakable antecedent; matches approved John 15:16 policy."
+    }
+  ],
+  "sourceDrift": [
+    {
+      "reference": "John 16:27",
+      "editableSource": "for the Cosmic Parent himself loves you",
+      "canonicalFinal": "for the Cosmic Parent loves you",
+      "action": "reconcile editable source to canonical, never restore obsolete wording"
+    }
+  ],
+  "releaseAuthorizedByUser": true,
+  "releaseExecuted": false
+}
