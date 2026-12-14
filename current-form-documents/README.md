@@ -12,12 +12,16 @@ This folder holds the current canonical reading edition of **The Way Version**.
 |---|---|
 | Artifact | [`the-way-current.epub`](the-way-current.epub) |
 | Coverage | 66 books / 1,189 chapters |
-| SHA-256 | `60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937` |
-| Verified | December 7, 2026 |
-| Previous release | Archived under `rendered-documents-history/2026-12-06_203154UTC/` |
+| SHA-256 | `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99` |
+| Verified | December 14, 2026 |
+| Previous release | Archived under `rendered-documents-history/2026-12-14_100024UTC/` |
 
 This EPUB includes the completed whole-Bible divine-pronoun consistency update, the 2026-09-11 original-name / Genesis narrative consistency update (39 reviewed verse-level edits), and the 2026-09-12 1 Corinthians divine-pronoun residual cleanup (4 reviewed verse-level edits), plus the 2026-09-12 high-priority original-name restoration release and crucifixion-inscription alignment (4 reviewed verse-level edits); see the [latest release notes](../editor-notes/consistency/2026-09-11-original-name-consistency.md). Website and application copies are verified separately when synchronized. It is suitable for Kindle, Apple Books, tablets, phones, and most EPUB-compatible e-readers.
 
+
+### Latest released five-verse grammar and divine-reference correction — December 14, 2026
+
+Isaiah 26:3, Isaiah 26:5, Psalms 147:10, Proverbs 15:9, and 2 Corinthians 11:20 were corrected after context review. The update fixes singular-they verb agreement, makes the divine subject explicit where the passage clearly refers to YHWH, and preserves singular-they where it refers to a person. This is the first release batch of an ongoing whole-Bible audit, not a completed audit. Canonical SHA-256: `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`. See `../change-logs/reports/2026-12-14-divine-pronoun-grammar-release.json` and `../editor-notes/consistency/2026-12-14-divine-pronoun-grammar-release.md`.
 
 ### Latest released John 16:23 divine-referent correction — December 7, 2026
 

@@ -67,3 +67,5 @@
 - **2026-11-25_071632UTC** — Divine Consistency Check: 5 exact Exodus divine-referent corrections; prior EPUB archived at `rendered-documents-history/2026-11-25_071632UTC/the-way-current.epub`; new SHA-256 `3e15eac8b67f5579f2df8c706f9269e7533a03c80e16872adc739a7ff35c4432`.
 
 - **2026-12-06_203154UTC** — John 16:23 divine-referent consistency correction; only John 16:23 changed in the EPUB; prior EPUB archived at `rendered-documents-history/2026-12-06_203154UTC/the-way-current.epub`; new SHA-256 `60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937`.
+
+- **2026-12-14_100024UTC** — Five-verse divine-pronoun/grammar first batch. Prior EPUB archived at `rendered-documents-history/2026-12-14_100024UTC/the-way-current.epub`; new SHA-256 `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`.

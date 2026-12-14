@@ -131,3 +131,7 @@ Five exact Exodus divine-referent consistency corrections: 14:25, 33:14, 33:19, 
 ## 2026-12-07 John 16:23 divine-referent consistency
 
 One exact verse correction: John 16:23 replaces the divine pronoun whose antecedent is “the Cosmic Parent” with the explicit title. The editable source was reconciled at John 16:23 and 16:27; John 16:27 was already correct in the canonical EPUB and was not a second Scripture change. The exact whole-Bible diff is John 16:23 only. Canonical EPUB SHA-256: `60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937`. See `../change-logs/reports/2026-12-07-john-16-23-release.json` and `../editor-notes/consistency/2026-12-07-john-16-23-release.md`.
+
+## 2026-12-14 whole-Bible divine-pronoun and grammar first batch
+
+Five exact, context-reviewed corrections in Isaiah 26:3, Isaiah 26:5, Psalms 147:10, Proverbs 15:9, and 2 Corinthians 11:20. This is an initial finite batch, not completion of the whole-Bible audit. Canonical SHA-256: `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`. See `../editor-notes/consistency/2026-12-14-divine-pronoun-grammar-release.md` and `../change-logs/reports/2026-12-14-divine-pronoun-grammar-release.json`.

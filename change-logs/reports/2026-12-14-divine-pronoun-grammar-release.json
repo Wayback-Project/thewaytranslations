@@ -1,0 +1,92 @@
+{
+  "release": "2026-12-14 Isaiah 26 divine reference and singular-they agreement corrections",
+  "generatedAt": "2026-12-14T10:00:24Z",
+  "priorEpubSha256": "60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937",
+  "releasedEpubSha256": "9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99",
+  "changedVerseCount": 5,
+  "changedReferences": [
+    "Isaiah 26:3",
+    "Isaiah 26:5",
+    "Psalms 147:10",
+    "Proverbs 15:9",
+    "2 Corinthians 11:20"
+  ],
+  "changes": [
+    {
+      "reference": "Isaiah 26:3",
+      "slug": "isaiah",
+      "chapter": 26,
+      "verse": 3,
+      "original": "You will keep whoever's mind is steadfast in perfect peace, because they trusts in you.",
+      "final": "You will keep whoever's mind is steadfast in perfect peace, because they trust in you.",
+      "rationale": "The antecedent is the singular, indefinite whoever, so singular they takes the base-form verb trust. This is a grammar correction; the pronoun does not refer to God."
+    },
+    {
+      "reference": "Isaiah 26:5",
+      "slug": "isaiah",
+      "chapter": 26,
+      "verse": 5,
+      "original": "For he has brought down those who dwell on high, the lofty city. He lays it low. He lays it low even to the ground. He brings it even to the dust.",
+      "final": "For YHWH has brought down those who dwell on high, the lofty city. YHWH lays it low. YHWH lays it low even to the ground. YHWH brings it even to the dust.",
+      "rationale": "Isaiah 26:4 names YHWH immediately before this verse, and the Hebrew verbs in 26:5 are third-person masculine singular with YHWH as the continuing subject. Repeating YHWH removes an ambiguous English pronoun while retaining the verse's actions and sequence."
+    },
+    {
+      "reference": "Psalms 147:10",
+      "slug": "psalms",
+      "chapter": 147,
+      "verse": 10,
+      "original": "YHWH doesn't delight in the strength of the horse. They takes no pleasure in the legs of a person.",
+      "final": "YHWH doesn't delight in the strength of the horse. YHWH takes no pleasure in the legs of a person.",
+      "rationale": "The subject continues to be YHWH from the surrounding verses, and the Hebrew verb is singular. Repeating the divine name resolves both the unintended singular-they agreement error and the unclear referent."
+    },
+    {
+      "reference": "Proverbs 15:9",
+      "slug": "proverbs",
+      "chapter": 15,
+      "verse": 9,
+      "original": "The way of the wicked is an abomination to YHWH, but they loves the one who follows after righteousness.",
+      "final": "The way of the wicked is an abomination to YHWH, but YHWH loves the one who follows after righteousness.",
+      "rationale": "The contrast is between what YHWH abhors and whom YHWH loves. The Hebrew verb is singular; repeating YHWH makes the subject explicit and corrects the agreement."
+    },
+    {
+      "reference": "2 Corinthians 11:20",
+      "slug": "2-corinthians",
+      "chapter": 11,
+      "verse": 20,
+      "original": "For you bear with a person, if they brings you into bondage, if they devours you, if they take you captive, if they exalts themselves, if they strikes you on the face.",
+      "final": "For you bear with a person, if they bring you into bondage, if they devour you, if they take you captive, if they exalt themselves, if they strike you on the face.",
+      "rationale": "They refers to the singular indefinite person. Singular they uses base-form verbs; take was already correct. This is a grammar correction and not a divine-pronoun case."
+    }
+  ],
+  "sourceFilesUpdated": [
+    "original-documents/rest_of_old_testament_restorative_translation.txt",
+    "original-documents/exodus_to_ecclesiastes_restorative_translation.txt",
+    "original-documents/rest_of_new_testament_restorative_translation.txt"
+  ],
+  "archivedPriorEpub": "rendered-documents-history/2026-12-14_100024UTC/the-way-current.epub",
+  "canonicalFallback": {
+    "schemaVersion": 1,
+    "releaseId": "canonical-9394e12410c24e82",
+    "canonicalEpubSha256": "9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99",
+    "generatedAt": "2026-12-14T10:00:24Z",
+    "contentSha256": "586e892b2c3772d2d2bfb7f6fb9c29c94a20da36d7cf4084c52125883fae432f",
+    "contentBytes": 30156475,
+    "contentUrl": "https://raw.githubusercontent.com/Wayback-Project/thewaytranslations/main/current-form-documents/mobile-reader/content.json",
+    "source": "canonical-github-fallback",
+    "bookCount": 66,
+    "chapterCount": 1189,
+    "verseSearchCount": 31102
+  },
+  "qa": {
+    "exactWholeBibleDiff": true,
+    "changedVerseCount": 5,
+    "verseRecords": 31102,
+    "bookCount": 66,
+    "chapterCount": 1189,
+    "epubZipXmlLinks": "pass",
+    "onlyExpectedBookMembersChanged": true,
+    "protectedContextChecks": "pass",
+    "editableSourceFilesReconciled": true
+  },
+  "downstreamStatus": "Website reader, public EPUB paths, primary mobile feed and mobile release pin require separate synchronization and live verification."
+}
