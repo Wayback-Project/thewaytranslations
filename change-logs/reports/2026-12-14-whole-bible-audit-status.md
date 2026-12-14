@@ -36,4 +36,13 @@ The first-pass pattern scan found 21 apparent singular-they/third-person-verb ca
 
 ## Cross-repository release status
 
-Canonical EPUB and fallback: released in this commit. Website/Netlify source, deployed EPUB copies, web reader corpus, primary mobile feed, and native app release pin: pending this downstream synchronization. Print handoff: pending appended release record. Each will be marked complete only after hashes and the five displayed verses have been verified at their destination.
+Digital synchronization is complete and live verified.
+
+- Canonical Scripture artifact commit: `2e08f1a171f22bc99bc8ce0971dc3b2b8f7a51eb`; EPUB SHA-256 `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`.
+- Production website branch commit: `b8892810e4c4fd940d9f07fbfb0bf955c80401d1`. The public EPUB download and five live reader entries were fetched and verified against the canonical SHA/text.
+- Production primary mobile feed: release `way-9394e12410c24e82`, content SHA-256 `732bd98cfaf8dca1f9255020e69d6e6e358e0f1ab915bc0b63ee7179e097fb7c`; complete live payload checksum verified.
+- Public canonical fallback: release `canonical-9394e12410c24e82`, content SHA-256 `586e892b2c3772d2d2bfb7f6fb9c29c94a20da36d7cf4084c52125883fae432f`; live manifest verified.
+- Native app metadata pin updated at `drafthead/biblewithoriginalnamesMobileApp` commit `a4ba236`. The generated reader package was synchronized locally; reader-release, Corinthians, original-name, and seamless-update checks passed. This did not build an executable or test a physical phone.
+- Print handoff: five exact entries and release provenance appended to the maintained print register. The full print Word master, typeset PDF, and physical proof have not been updated.
+
+The whole-Bible contextual review remains in progress. The remaining 9,669 queue entries still require individual decisions and no-change dispositions.

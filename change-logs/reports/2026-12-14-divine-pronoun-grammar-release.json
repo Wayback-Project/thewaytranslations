@@ -88,5 +88,5 @@
     "protectedContextChecks": "pass",
     "editableSourceFilesReconciled": true
   },
-  "downstreamStatus": "Website reader, public EPUB paths, primary mobile feed and mobile release pin require separate synchronization and live verification."
+  "downstreamStatus": "Digital release synchronized and live verified. Production website branch b8892810e4c4fd940d9f07fbfb0bf955c80401d1; native app metadata pin a4ba236. Print handoff appended; print master and proof remain separate."
 }
