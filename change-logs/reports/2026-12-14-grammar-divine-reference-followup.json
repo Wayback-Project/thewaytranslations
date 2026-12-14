@@ -169,5 +169,16 @@
     "onlyExpectedBookMembersChanged": true,
     "sourceTextReconciled": true
   },
-  "downstreamStatus": "Website, primary mobile feed, public fallback, and app release pin require separate regeneration and live verification."
+  "downstreamStatus": "Complete and live verified: canonical EPUB, Netlify reader/downloads, primary mobile feed, public GitHub fallback, and native app content pin all match canonical EPUB SHA-256 795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b. No native binary or physical device test was part of this content-only release; print master/PDF/proof remain a separate handoff.",
+  "downstreamReleaseStatus": {
+    "canonicalCommit": "300f37c777b18bf361c133e0284fd4c9fd99f425",
+    "websiteNetlifyCommit": "27ad75bbdf14e7677fce992756a8ad8d2e55edde",
+    "mobilePinCommit": "f3a7eb658051f16701e5438ed1337a881aff0930",
+    "primaryMobileFeedRelease": "way-795ce847c69f80c6",
+    "primaryMobileFeedContentSha256": "9f83b2bcd91fa2b554fdb1d3df20429a5de1184f7a2cbda6df799d7c9a3a17e4",
+    "canonicalFallbackRelease": "canonical-795ce847c69f80c6",
+    "canonicalFallbackContentSha256": "4c7d038966f85580806b24c0a61d0e8b5d7a425449b94f1871d068ad9ac6a4e2",
+    "liveChecks": "Canonical EPUB, live EPUB download, 17 modified reader verses, primary mobile manifest/payload, and public fallback manifest/payload verified.",
+    "print": "Digital print handoff updated; full print master, typeset PDF, and proof not updated."
+  }
 }

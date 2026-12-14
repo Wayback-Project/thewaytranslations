@@ -40,13 +40,13 @@ The first-pass pattern scan found 21 apparent singular-they/third-person-verb ca
 
 ## Cross-repository release status
 
-The first five-verse batch is live verified. The twelve-verse follow-up is being synchronized as the current content release; canonical release is complete, but production and mobile metadata are not marked current until live hashes and all 12 target verses pass.
+Both digital correction batches are live and verified as of 14 December 2026. The 17 exact changes match across the canonical EPUB, Netlify reader and EPUB downloads, primary mobile update feed, public GitHub fallback, and the native app's pinned feed metadata.
 
-- Canonical Scripture artifact commit: `2e08f1a171f22bc99bc8ce0971dc3b2b8f7a51eb`; EPUB SHA-256 `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`.
-- Production website branch commit: `b8892810e4c4fd940d9f07fbfb0bf955c80401d1`. The public EPUB download and five live reader entries were fetched and verified against the canonical SHA/text.
-- Production primary mobile feed: release `way-9394e12410c24e82`, content SHA-256 `732bd98cfaf8dca1f9255020e69d6e6e358e0f1ab915bc0b63ee7179e097fb7c`; complete live payload checksum verified.
-- Public canonical fallback: release `canonical-9394e12410c24e82`, content SHA-256 `586e892b2c3772d2d2bfb7f6fb9c29c94a20da36d7cf4084c52125883fae432f`; live manifest verified.
-- Native app metadata pin updated at `drafthead/biblewithoriginalnamesMobileApp` commit `a4ba236`. The generated reader package was synchronized locally; reader-release, Corinthians, original-name, and seamless-update checks passed. This did not build an executable or test a physical phone.
-- Print handoff: five exact entries and release provenance appended to the maintained print register. The full print Word master, typeset PDF, and physical proof have not been updated.
+- Canonical Scripture artifact commit: `300f37c777b18bf361c133e0284fd4c9fd99f425`; EPUB SHA-256 `795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b`.
+- Production website branch commit: `27ad75bbdf14e7677fce992756a8ad8d2e55edde`. The public EPUB download returned HTTP 200 and matched the canonical EPUB byte hash. All 17 changed reader entries were fetched live and matched exact wording and source SHA.
+- Production primary mobile feed: release `way-795ce847c69f80c6`, content SHA-256 `9f83b2bcd91fa2b554fdb1d3df20429a5de1184f7a2cbda6df799d7c9a3a17e4`; complete live payload checksum verified.
+- Public canonical fallback: release `canonical-795ce847c69f80c6`, content SHA-256 `4c7d038966f85580806b24c0a61d0e8b5d7a425449b94f1871d068ad9ac6a4e2`; live manifest and payload checksum verified.
+- Native app metadata pin updated at `drafthead/biblewithoriginalnamesMobileApp` commit `f3a7eb658051f16701e5438ed1337a881aff0930`. The generated reader package was synchronized locally; reader-release, Corinthians, original-name, and seamless-update checks passed. This was a content-only release: no new executable was built and no physical phone was tested.
+- Print handoff: both correction batches, exact before/after text, rationale, and current release provenance are appended to “For Print Update — Bible with Original Names.” The full print Word master, typeset PDF, and physical proof have not been updated or proofed.
 
-The whole-Bible contextual review remains in progress. The remaining 9,672 queue entries still require individual decisions and no-change dispositions.
+The whole-Bible contextual review remains in progress. Of the 9,673 current pronoun-bearing verse records, 17 have been adjudicated and corrected; 9,672 still require contextual decisions. A separate high-recall scan has 30 singular-they agreement candidates pending review. Neither queue count is a count of confirmed errors. The broader grammar review across all 31,102 verses is also incomplete.
