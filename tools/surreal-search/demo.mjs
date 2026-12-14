@@ -1,5 +1,9 @@
 import { Surreal } from 'surrealdb';
-const db=new Surreal(); await db.connect(process.env.SURREAL_URL||'http://127.0.0.1:8000/rpc'); await db.signin({username:process.env.SURREAL_USER||'root',password:process.env.SURREAL_PASS||'root'}); await db.use({namespace:process.env.SURREAL_NS||'way',database:process.env.SURREAL_DB||'bible'});
+if (!process.env.SURREAL_USER || !process.env.SURREAL_PASS) {
+  console.error('SURREAL_USER and SURREAL_PASS must be set (no default credentials).');
+  process.exit(1);
+}
+const db=new Surreal(); await db.connect(process.env.SURREAL_URL||'http://127.0.0.1:8000/rpc'); await db.signin({username:process.env.SURREAL_USER,password:process.env.SURREAL_PASS}); await db.use({namespace:process.env.SURREAL_NS||'way',database:process.env.SURREAL_DB||'bible'});
 const unwrap = (r) => (Array.isArray(r?.[0]) ? r[0] : (r?.[0]?.result || []));
 
 const e=unwrap(await db.query('SELECT ref,text FROM verse WHERE string::contains(text, "Elohim") LIMIT 50;'));
