@@ -2,9 +2,9 @@
 
 ## Status
 
-The audit is **in progress**. The latest canonical artifact is the GitHub `main` EPUB at commit `a08fbf7bdcfd2204894a7db7997dd7e8431e61cd`, SHA-256 `60e54bd150cfa7bfa7fd21db71c5ce5561556cc45462cda7274347464cd8a937`. A first five-verse correction batch has now been released as canonical SHA-256 `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`. It does **not** mean the full 31,102-verse review is complete.
+The audit is **in progress**. Two correction batches covering 17 references have been prepared from the current GitHub `main` baseline. The new canonical SHA-256 is `795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b`. This does **not** mean the full 31,102-verse review is complete.
 
-The accompanying [masculine-pronoun review queue](2026-12-14-masculine-pronoun-review-queue.tsv) lists every verse in the released corpus containing `he`, `him`, `his`, or `himself`, with adjacent verse context and a review status. It is a discovery and tracking aid, not an error list: many entries refer correctly to Yeshua, named men, or other masculine referents. At this point 9,674 verses are in the queue; five have been resolved in the first batch and the remaining entries still require contextual adjudication.
+The accompanying [masculine-pronoun review queue](2026-12-14-masculine-pronoun-review-queue.tsv) lists every verse in the released corpus containing `he`, `him`, `his`, or `himself`, with adjacent verse context and a review status. It is a discovery and tracking aid, not an error list: many entries refer correctly to Yeshua, named men, or other masculine referents. At this point 9,673 current verses containing masculine pronouns are in the queue. These are not all errors; 9,672 entries remain to be contextually adjudicated, and one already-corrected verse remains because it contains a human masculine referent. The 17 correction references are documented in two exact change reports.
 
 ## First release batch
 
@@ -18,6 +18,10 @@ The accompanying [masculine-pronoun review queue](2026-12-14-masculine-pronoun-r
 
 Hebrew checks consulted for Isaiah 26:5, Psalm 147:10, and Proverbs 15:9: [Isaiah 26:5 Hebrew analysis](https://biblehub.com/text/isaiah/26-5.htm), [Psalm 147:10 Hebrew analysis](https://biblehub.com/text/psalms/147-10.htm), and [Proverbs 15:9 Hebrew analysis](https://biblehub.com/text/proverbs/15-9.htm). The change records explain each contextual decision.
 
+## Second release batch
+
+The follow-up batch addresses Leviticus 16:17; Leviticus 25:26; Numbers 35:8; Ezra 1:4; Job 12:14; Psalms 57:3; Isaiah 19:17; Isaiah 44:13; Jeremiah 5:28; Daniel 5:21; John 16:2; and 1 Corinthians 14:5. It includes singular-they agreement repairs, explicit YHWH/Elohim subjects where the context is clear, and a Jeremiah 5:28 verb phrase checked against Hebrew morphology. Exact before/after wording and rationale are in the [follow-up release report](2026-12-14-grammar-divine-reference-followup.json) and [editor note](../../editor-notes/consistency/2026-12-14-grammar-divine-reference-followup.md).
+
 ## Review method and safeguards
 
 1. Fetch the canonical translation repository and verify its published GitHub `main` state before review. The canonical EPUB, its SHA-256, and release history are the source of truth; local working translation files are not assumed current.
@@ -30,13 +34,13 @@ Hebrew checks consulted for Isaiah 26:5, Psalm 147:10, and Proverbs 15:9: [Isaia
 
 ## Review progress and limits
 
-The 9,674-verse queue is a concrete denominator for the pronoun track, not a claim that those verses are errors. The completed first batch covers five references. All other entries remain pending until they have been read in context. A separate grammar track must also cover the full corpus, including agreement, articles, tense, sentence structure, and malformed text. Automated grammar flags can be false positives and are not approved edits.
+The 9,673-verse queue is a concrete denominator for the current masculine-pronoun track, not a claim that those verses are errors. Two batches have resolved 17 references. All other entries remain pending until they have been read in context. A separate grammar track must also cover the full corpus, including agreement, articles, tense, sentence structure, and malformed text. Automated grammar flags can be false positives and are not approved edits.
 
-The first-pass pattern scan found 21 apparent singular-they/third-person-verb candidates before adjudication; most require distinguishing actual agreement errors from nouns ending in `s`, modal constructions, plural subjects, and embedded-clause subjects. Isaiah 26:3 and 2 Corinthians 11:20 were confirmed in the released batch. Remaining candidates will be dispositioned individually in the audit tracker before any later correction release.
+The first-pass pattern scan found 21 apparent singular-they/third-person-verb candidates before adjudication; most require distinguishing actual agreement errors from nouns ending in `s`, modal constructions, plural subjects, and embedded-clause subjects. Isaiah 26:3, 2 Corinthians 11:20, and the 12 follow-up references listed in the release report were confirmed and released. A current high-recall lexical scan still flags 30 verse records for `they` followed by an `-s` form; most may be valid plural constructions or other false positives and remain pending contextual review. The candidate list is in [singular-they agreement candidates](2026-12-14-singular-they-agreement-candidates.tsv). Remaining candidates will be dispositioned individually before any later correction release.
 
 ## Cross-repository release status
 
-Digital synchronization is complete and live verified.
+The first five-verse batch is live verified. The twelve-verse follow-up is being synchronized as the current content release; canonical release is complete, but production and mobile metadata are not marked current until live hashes and all 12 target verses pass.
 
 - Canonical Scripture artifact commit: `2e08f1a171f22bc99bc8ce0971dc3b2b8f7a51eb`; EPUB SHA-256 `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`.
 - Production website branch commit: `b8892810e4c4fd940d9f07fbfb0bf955c80401d1`. The public EPUB download and five live reader entries were fetched and verified against the canonical SHA/text.
@@ -45,4 +49,4 @@ Digital synchronization is complete and live verified.
 - Native app metadata pin updated at `drafthead/biblewithoriginalnamesMobileApp` commit `a4ba236`. The generated reader package was synchronized locally; reader-release, Corinthians, original-name, and seamless-update checks passed. This did not build an executable or test a physical phone.
 - Print handoff: five exact entries and release provenance appended to the maintained print register. The full print Word master, typeset PDF, and physical proof have not been updated.
 
-The whole-Bible contextual review remains in progress. The remaining 9,669 queue entries still require individual decisions and no-change dispositions.
+The whole-Bible contextual review remains in progress. The remaining 9,672 queue entries still require individual decisions and no-change dispositions.

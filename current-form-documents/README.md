@@ -12,12 +12,16 @@ This folder holds the current canonical reading edition of **The Way Version**.
 |---|---|
 | Artifact | [`the-way-current.epub`](the-way-current.epub) |
 | Coverage | 66 books / 1,189 chapters |
-| SHA-256 | `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99` |
+| SHA-256 | `795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b` |
 | Verified | December 14, 2026 |
 | Previous release | Archived under `rendered-documents-history/2026-12-14_100024UTC/` |
 
 This EPUB includes the completed whole-Bible divine-pronoun consistency update, the 2026-09-11 original-name / Genesis narrative consistency update (39 reviewed verse-level edits), and the 2026-09-12 1 Corinthians divine-pronoun residual cleanup (4 reviewed verse-level edits), plus the 2026-09-12 high-priority original-name restoration release and crucifixion-inscription alignment (4 reviewed verse-level edits); see the [latest release notes](../editor-notes/consistency/2026-09-11-original-name-consistency.md). Website and application copies are verified separately when synchronized. It is suitable for Kindle, Apple Books, tablets, phones, and most EPUB-compatible e-readers.
 
+
+### Latest released twelve-verse grammar and divine-reference follow-up — December 14, 2026
+
+A second contextual batch corrected Leviticus 16:17; Leviticus 25:26; Numbers 35:8; Ezra 1:4; Job 12:14; Psalms 57:3; Isaiah 19:17; Isaiah 44:13; Jeremiah 5:28; Daniel 5:21; John 16:2; and 1 Corinthians 14:5. The changes correct singular-they agreement, repair an ungrammatical verb phrase, and explicitly name YHWH/Elohim where the context identifies the divine subject. The whole-Bible audit remains in progress. Canonical SHA-256: `795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b. See `../change-logs/reports/2026-12-14-grammar-divine-reference-followup.json` and `../editor-notes/consistency/2026-12-14-grammar-divine-reference-followup.md`.
 
 ### Latest released five-verse grammar and divine-reference correction — December 14, 2026
 

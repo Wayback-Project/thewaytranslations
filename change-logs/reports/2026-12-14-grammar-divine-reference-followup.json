@@ -1,0 +1,173 @@
+{
+  "release": "2026-12-14 contextual grammar and divine-reference follow-up",
+  "generatedAt": "2026-12-14T10:15:44Z",
+  "priorEpubSha256": "9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99",
+  "releasedEpubSha256": "795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b",
+  "changedVerseCount": 12,
+  "changedReferences": [
+    "Leviticus 16:17",
+    "Leviticus 25:26",
+    "Numbers 35:8",
+    "Ezra 1:4",
+    "Job 12:14",
+    "Psalms 57:3",
+    "Isaiah 19:17",
+    "Isaiah 44:13",
+    "Jeremiah 5:28",
+    "Daniel 5:21",
+    "John 16:2",
+    "1 Corinthians 14:5"
+  ],
+  "changes": [
+    {
+      "reference": "Leviticus 16:17",
+      "slug": "leviticus",
+      "chapter": 16,
+      "verse": 17,
+      "original": "There shall be no one in the Tent of Meeting when they enters to make atonement in the Holy Place, until they come out, and has made atonement for themselves and for their household, and for all the assembly of Israel.",
+      "final": "There shall be no one in the Tent of Meeting when they enter to make atonement in the Holy Place, until they come out, and have made atonement for themselves and for their household, and for all the assembly of Israel.",
+      "rationale": "The antecedent no one is singular indefinite; singular they requires enter and have.",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt"
+    },
+    {
+      "reference": "Leviticus 25:26",
+      "slug": "leviticus",
+      "chapter": 25,
+      "verse": 26,
+      "original": "If someone has no one to redeem it, and they becomes prosperous and finds sufficient means to redeem it;",
+      "final": "If someone has no one to redeem it, and they become prosperous and find sufficient means to redeem it;",
+      "rationale": "Someone is singular indefinite; singular they requires become and find.",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt"
+    },
+    {
+      "reference": "Numbers 35:8",
+      "slug": "numbers",
+      "chapter": 35,
+      "verse": 8,
+      "original": "Concerning the cities which you shall give of the possession of the children of Israel, from the many you shall take many; and from the few you shall take few: everyone according to their inheritance which they inherits shall give of their cities to the Levites.",
+      "final": "Concerning the cities which you shall give of the possession of the children of Israel, from the many you shall take many; and from the few you shall take few: everyone according to their inheritance which they inherit shall give of their cities to the Levites.",
+      "rationale": "Everyone is singular indefinite; singular they requires inherit.",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt"
+    },
+    {
+      "reference": "Ezra 1:4",
+      "slug": "ezra",
+      "chapter": 1,
+      "verse": 4,
+      "original": "Whoever is left, in any place where they sojourns, let the men of their place help him with silver, and with gold, and with goods, and with animals, besides the freewill offering for the house of Elohim which is in Yerushalayim.",
+      "final": "Whoever is left, in any place where they sojourn, let the men of their place help him with silver, and with gold, and with goods, and with animals, besides the freewill offering for the house of Elohim which is in Yerushalayim.",
+      "rationale": "Whoever is singular indefinite; singular they requires sojourn.",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt"
+    },
+    {
+      "reference": "Job 12:14",
+      "slug": "job",
+      "chapter": 12,
+      "verse": 14,
+      "original": "Behold, he breaks down, and it can't be built again. They imprisons a person, and there can be no release.",
+      "final": "Behold, Elohim breaks down, and it can't be built again. Elohim imprisons a person, and there can be no release.",
+      "rationale": "Job 12:13 names Elohim as the subject. Naming Elohim removes the unintended divine masculine pronouns while preserving the paired actions.",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt"
+    },
+    {
+      "reference": "Psalms 57:3",
+      "slug": "psalms",
+      "chapter": 57,
+      "verse": 3,
+      "original": "They will send from heavens, and save me, they rebukes the one who is pursuing me. Selah. Elohim will send out Elohim’s loving kindness and Elohim’s truth.",
+      "final": "Elohim will send from the heavens and save me; Elohim rebukes the one who is pursuing me. Selah. Elohim will send out Elohim’s loving kindness and Elohim’s truth.",
+      "rationale": "The surrounding verse names Elohim; the Hebrew poem carries the same divine subject through sending, saving, and rebuking. The repeated name resolves the subject clearly.",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt"
+    },
+    {
+      "reference": "Isaiah 19:17",
+      "slug": "isaiah",
+      "chapter": 19,
+      "verse": 17,
+      "original": "The land of Yehudah will become a terror to Mitzrayim. Everyone to whom mention is made of it will be afraid, because of the plans of YHWH of Armies, which they determines against it.",
+      "final": "The land of Yehudah will become a terror to Mitzrayim. Everyone to whom mention is made of it will be afraid, because of the plans of YHWH of Armies, which YHWH determines against it.",
+      "rationale": "The clause explicitly names YHWH of Armies as the subject; singular they with determines is ungrammatical and obscures the divine referent.",
+      "sourceFile": "original-documents/rest_of_old_testament_restorative_translation.txt"
+    },
+    {
+      "reference": "Isaiah 44:13",
+      "slug": "isaiah",
+      "chapter": 44,
+      "verse": 13,
+      "original": "The carpenter stretches out a line. He marks it out with a pencil. He shapes it with planes. They marks it out with compasses, and shapes it like the figure of a person, with the beauty of a person, to reside in a house.",
+      "final": "The carpenter stretches out a line. He marks it out with a pencil. He shapes it with planes. They mark it out with compasses, and shape it like the figure of a person, with the beauty of a person, to reside in a house.",
+      "rationale": "The singular they refers to the carpenter; use base-form mark and shape.",
+      "sourceFile": "original-documents/rest_of_old_testament_restorative_translation.txt"
+    },
+    {
+      "reference": "Jeremiah 5:28",
+      "slug": "jeremiah",
+      "chapter": 5,
+      "verse": 28,
+      "original": "They are grew fat, they shine: yes, they overpass in deeds of wickedness; they don't plead the cause, the cause of the fatherless, that they may prosper; and the right of the needy they don't judge.",
+      "final": "They have grown fat, they shine: yes, they overpass in deeds of wickedness; they don't plead the cause, the cause of the fatherless, that they may prosper; and the right of the needy they don't judge.",
+      "rationale": "The Hebrew verb is plural perfect (“they have grown fat”); the existing “are grew fat” is ungrammatical.",
+      "sourceFile": "original-documents/rest_of_old_testament_restorative_translation.txt"
+    },
+    {
+      "reference": "Daniel 5:21",
+      "slug": "daniel",
+      "chapter": 5,
+      "verse": 21,
+      "original": "and he was driven from the human beings, and his heart was made like the animals', and his dwelling was with the wild donkeys; he was fed with grass like oxen, and his body was wet with the dew of the sky; until they knew that the Most High Elohim rules in the kingdom of people, and that they sets up over it whoever they will.",
+      "final": "and he was driven from the human beings, and his heart was made like the animals', and his dwelling was with the wild donkeys; he was fed with grass like oxen, and his body was wet with the dew of the sky; until they knew that the Most High Elohim rules in the kingdom of people, and that the Most High Elohim sets up over it whoever the Most High Elohim wishes.",
+      "rationale": "The Most High Elohim is the continuing singular subject. Repeat the divine name and make the final clause grammatical.",
+      "sourceFile": "original-documents/rest_of_old_testament_restorative_translation.txt"
+    },
+    {
+      "reference": "John 16:2",
+      "slug": "john",
+      "chapter": 16,
+      "verse": 2,
+      "original": "They will put you out of the synagogues. Yes, the time comes that whoever kills you will think that they offers service to Elohim.",
+      "final": "They will put you out of the synagogues. Yes, the time comes that whoever kills you will think that they offer service to Elohim.",
+      "rationale": "They refers to the singular indefinite whoever; singular they requires offer.",
+      "sourceFile": "original-documents/john_restorative_translation.txt"
+    },
+    {
+      "reference": "1 Corinthians 14:5",
+      "slug": "1-corinthians",
+      "chapter": 14,
+      "verse": 5,
+      "original": "Now I desire to have you all speak with other languages, but rather that you would prophesy. For they are greater who prophesies than the one who speaks with other languages, unless they interprets, that the assembly may be built up.",
+      "final": "Now I desire to have you all speak with other languages, but rather that you would prophesy. For the one who prophesies is greater than the one who speaks with other languages, unless they interpret, that the assembly may be built up.",
+      "rationale": "The passage contrasts a single speaker who prophesies with one who speaks in languages; identify the former explicitly and use base-form interpret with singular they.",
+      "sourceFile": "original-documents/rest_of_new_testament_restorative_translation.txt"
+    }
+  ],
+  "sourceFilesUpdated": [
+    "original-documents/exodus_to_ecclesiastes_restorative_translation.txt",
+    "original-documents/rest_of_old_testament_restorative_translation.txt",
+    "original-documents/john_restorative_translation.txt",
+    "original-documents/rest_of_new_testament_restorative_translation.txt"
+  ],
+  "archivedPriorEpub": "rendered-documents-history/2026-12-14_101544UTC/the-way-current.epub",
+  "canonicalFallback": {
+    "schemaVersion": 1,
+    "releaseId": "canonical-795ce847c69f80c6",
+    "canonicalEpubSha256": "795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b",
+    "generatedAt": "2026-12-14T10:15:44Z",
+    "contentSha256": "4c7d038966f85580806b24c0a61d0e8b5d7a425449b94f1871d068ad9ac6a4e2",
+    "contentBytes": 30156691,
+    "contentUrl": "https://raw.githubusercontent.com/Wayback-Project/thewaytranslations/main/current-form-documents/mobile-reader/content.json",
+    "source": "canonical-github-fallback",
+    "bookCount": 66,
+    "chapterCount": 1189,
+    "verseSearchCount": 31102
+  },
+  "qa": {
+    "exactWholeBibleDiff": true,
+    "verseRecords": 31102,
+    "bookCount": 66,
+    "chapterCount": 1189,
+    "epubZipXmlLinks": "pass",
+    "onlyExpectedBookMembersChanged": true,
+    "sourceTextReconciled": true
+  },
+  "downstreamStatus": "Website, primary mobile feed, public fallback, and app release pin require separate regeneration and live verification."
+}

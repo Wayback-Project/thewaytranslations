@@ -135,3 +135,7 @@ One exact verse correction: John 16:23 replaces the divine pronoun whose anteced
 ## 2026-12-14 whole-Bible divine-pronoun and grammar first batch
 
 Five exact, context-reviewed corrections in Isaiah 26:3, Isaiah 26:5, Psalms 147:10, Proverbs 15:9, and 2 Corinthians 11:20. This is an initial finite batch, not completion of the whole-Bible audit. Canonical SHA-256: `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`. See `../editor-notes/consistency/2026-12-14-divine-pronoun-grammar-release.md` and `../change-logs/reports/2026-12-14-divine-pronoun-grammar-release.json`.
+
+## 2026-12-14 contextual grammar and divine-reference follow-up
+
+Twelve exact corrections across Leviticus, Numbers, Ezra, Job, Psalms, Isaiah, Jeremiah, Daniel, John, and 1 Corinthians. Canonical SHA-256: `795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b`. The full Bible-wide audit remains in progress. See `../editor-notes/consistency/2026-12-14-grammar-divine-reference-followup.md` and `../change-logs/reports/2026-12-14-grammar-divine-reference-followup.json`.
