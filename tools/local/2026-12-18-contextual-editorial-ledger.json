@@ -1,0 +1,61 @@
+{
+  "status": "authorized exact finite release",
+  "release": "2026-12-18-contextual-editorial",
+  "rows": [
+    {
+      "slug": "judges",
+      "chapter": 8,
+      "verse": 35,
+      "reference": "Judges 8:35",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt",
+      "original": "neither shown they kindness to the house of Jerubbaal, [who is] Gid'on, according to all the goodness which he had shown to Israel.",
+      "final": "neither did they show kindness to the house of Jerubbaal, [who is] Gid'on, according to all the goodness which he had shown to Israel.",
+      "rationale": "The Hebrew plural verb refers to the Israelites. Use a finite English construction while preserving the continuation and name.",
+      "source": "https://biblehub.com/text/judges/8-35.htm"
+    },
+    {
+      "slug": "job",
+      "chapter": 37,
+      "verse": 7,
+      "reference": "Job 37:7",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt",
+      "original": "They seals up the hand of everyone, that all people whom they have made may know it.",
+      "final": "Elohim seals up the hand of everyone, so that all people may know Elohim's work.",
+      "rationale": "The Hebrew permits different readings of the final clause. Adopt the reading in which God restrains human activity so people recognize God's work. The alternative connects the people with those God made.",
+      "source": "https://classic.net.bible.org/verse.php?book=Job&chapter=37&verse=7"
+    },
+    {
+      "slug": "isaiah",
+      "chapter": 50,
+      "verse": 4,
+      "reference": "Isaiah 50:4",
+      "sourceFile": "original-documents/rest_of_old_testament_restorative_translation.txt",
+      "original": "YHWH God has given me the tongue of those who are taught, that I may know how to sustain with words the one who is weary: they wakens morning by morning, they wakens my ear to hear as those who are taught.",
+      "final": "YHWH God has given me the tongue of those who are taught, that I may know how to sustain with words the one who is weary: YHWH God awakens morning by morning; YHWH God awakens my ear to hear as those who are taught.",
+      "rationale": "Both Hebrew verbs are singular and refer back to YHWH God, named at the start of the verse.",
+      "source": "https://www.openbible.com/text/isaiah/50-4.htm"
+    },
+    {
+      "slug": "ezekiel",
+      "chapter": 33,
+      "verse": 12,
+      "reference": "Ezekiel 33:12",
+      "sourceFile": "original-documents/rest_of_old_testament_restorative_translation.txt",
+      "original": "You, child of humanity, tell the children of your people, The righteousness of the righteous shall not deliver him in the day of his disobedience; and as for the wickedness of the wicked, he shall not fall thereby in the day that he turns from his wickedness; neither shall the one who is righteous be able to live thereby in the day that they wrongdoings.",
+      "final": "You, child of humanity, tell the children of your people, The righteousness of the righteous shall not deliver him in the day of his disobedience; and as for the wickedness of the wicked, he shall not fall thereby in the day that he turns from his wickedness; neither shall the one who is righteous be able to live thereby in the day of their wrongdoing.",
+      "rationale": "Repair the malformed final clause while retaining the generic individual and the meaning of wrongdoing.",
+      "source": "https://classic.net.bible.org/verse.php?book=eze&chapter=33&verse=12"
+    },
+    {
+      "slug": "1-john",
+      "chapter": 2,
+      "verse": 29,
+      "reference": "1 John 2:29",
+      "sourceFile": "original-documents/rest_of_new_testament_restorative_translation.txt",
+      "original": "If you know that they are righteous, you know that everyone who practices righteousness is born of him.",
+      "final": "If you know that Elohim is righteous, you know that everyone who practices righteousness is born of Elohim.",
+      "rationale": "The one from whom believers are born is commonly understood as God. The first clause can also be read of Christ; this release chooses the consistent divine-parent reading. See the decision note.",
+      "source": "https://classic.net.bible.org/verse.php?book=1Jo&chapter=2&verse=29"
+    }
+  ]
+}

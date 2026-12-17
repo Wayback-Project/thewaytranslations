@@ -139,3 +139,7 @@ Five exact, context-reviewed corrections in Isaiah 26:3, Isaiah 26:5, Psalms 147
 ## 2026-12-14 contextual grammar and divine-reference follow-up
 
 Twelve exact corrections across Leviticus, Numbers, Ezra, Job, Psalms, Isaiah, Jeremiah, Daniel, John, and 1 Corinthians. Canonical SHA-256: `795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b`. The full Bible-wide audit remains in progress. See `../editor-notes/consistency/2026-12-14-grammar-divine-reference-followup.md` and `../change-logs/reports/2026-12-14-grammar-divine-reference-followup.json`.
+
+## 2026-12-18 contextual editorial release
+
+Five contextual corrections in Judges, Job, Isaiah, Ezekiel, and 1 John. Canonical SHA-256: `0aece8ec5ec42db11bcadb8982232ea04fa31c552c030eddaaf7a659d7fec359`. The full Bible-wide audit remains in progress. See `../editor-notes/consistency/2026-12-18-contextual-editorial.md` and `../change-logs/reports/2026-12-18-contextual-editorial.json`.

@@ -71,3 +71,5 @@
 - **2026-12-14_100024UTC** — Five-verse divine-pronoun/grammar first batch. Prior EPUB archived at `rendered-documents-history/2026-12-14_100024UTC/the-way-current.epub`; new SHA-256 `9394e12410c24e82147f48a85f723ba127833d029eee3ab96655bdf0108bfd99`.
 
 - **2026-12-14_101544UTC** — Twelve-verse grammar/divine-reference follow-up. Prior EPUB archived at `rendered-documents-history/2026-12-14_101544UTC/the-way-current.epub`; new SHA-256 `795ce847c69f80c6877b63bdbaebaefcf51ea1a789b5f32d0aea4050eaf5510b`.
+
+- **2026-12-17_193940UTC** — Five-verse contextual editorial release. Prior EPUB archived at `rendered-documents-history/2026-12-17_193940UTC/the-way-current.epub`; new SHA-256 `0aece8ec5ec42db11bcadb8982232ea04fa31c552c030eddaaf7a659d7fec359`.

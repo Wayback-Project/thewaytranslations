@@ -60,3 +60,7 @@ The companion [refreshed TSV](2026-12-15-singular-they-candidates.tsv) includes 
 This is a proposal report, not a claim that the full audit is complete. The December 14 digital corrections remain released and synchronized. The 9,670 pending pronoun records and the broader 31,102-verse grammar pass still need contextual decisions. No changes in this report have been applied to the translation.
 
 Related records: [whole-Bible audit status](2026-12-14-whole-bible-audit-status.md), [masculine-pronoun review queue](2026-12-14-masculine-pronoun-review-queue.tsv), and [December 14 follow-up change report](2026-12-14-grammar-divine-reference-followup.json).
+
+## Subsequent disposition
+
+The five decisions and exact released wording are recorded in [the December 18 release](2026-12-18-contextual-editorial.json) and [editorial notes](../../editor-notes/consistency/2026-12-18-contextual-editorial.md). The remaining ambiguous passages and broader audit still require contextual review.
