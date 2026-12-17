@@ -32,3 +32,11 @@ This is a content-only release. Compatible installed apps receive the update thr
 ## Remaining review
 
 The wider contextual and grammar audit is still open. A scan of the corpus and review of flagged passages do not establish that every verse has been individually adjudicated. The [editorial notes](../../editor-notes/consistency/2026-12-18-contextual-editorial.md) explain the retained and unresolved referents. The [earlier queue](2026-12-14-whole-bible-audit-status.md) is a historical baseline and should be refreshed before its counts are used as current status.
+
+## Pipeline reconciliation follow-up
+
+The December 7 cross-repository runbook and December canonical integrity plan were checked against this release. The separate print handoff now contains the seven exact Current → Final rows and release provenance. The physical print master and PDF remain unchanged.
+
+Website `main` was separately aligned at `329d43eba1332d4f9b4819c81c101ecbbd624500` without merging unrelated UI work. Its build subsequently generated `245e528684c392908f7b8a990a29538e424d4c36`. Both website branches identify the same canonical EPUB and have identical book and search content. The independently generated main feed has a different payload hash because its generation timestamp differs. Production remains the `netlify` branch and its feed hash above governs live delivery.
+
+The current canonical EPUB matches all 29 exact final rows from the November 25, December 14 and December 18 release reports checked here. The older 1,366-row historical regression result was recorded at its earlier baseline and has not been fully rerun in this follow-up. The permanent cumulative-registry CI gate proposed in the integrity plan remains outstanding. The full contextual audit and physical-device and print proof checks remain open.
