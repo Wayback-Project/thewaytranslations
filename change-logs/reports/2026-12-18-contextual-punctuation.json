@@ -1,0 +1,63 @@
+{
+  "release": "2026-12-18-contextual-punctuation",
+  "generatedAt": "2026-12-17T19:43:40Z",
+  "priorEpubSha256": "0aece8ec5ec42db11bcadb8982232ea04fa31c552c030eddaaf7a659d7fec359",
+  "releasedEpubSha256": "80bfb902f33c5de55fc49cfaa262cf533b2788318aa8b9c78807d7fe8e52ebdd",
+  "changedVerseCount": 2,
+  "changedReferences": [
+    "Acts 19:2",
+    "2 Kings 17:38"
+  ],
+  "changes": [
+    {
+      "slug": "acts",
+      "chapter": 19,
+      "verse": 2,
+      "reference": "Acts 19:2",
+      "sourceFile": "original-documents/acts_restorative_translation.txt",
+      "original": "He said to them, \"Did you receive the Ruach of Elohim when you believed?\" They said to him, \"No, we haven't even heard that there is a the Ruach of Elohim.\"",
+      "final": "He said to them, \"Did you receive the Ruach of Elohim when you believed?\" They said to him, \"No, we haven't even heard that there is the Ruach of Elohim.\"",
+      "rationale": "Remove the duplicated article.",
+      "source": "https://biblehub.com/acts/19-2.htm"
+    },
+    {
+      "slug": "2-kings",
+      "chapter": 17,
+      "verse": 38,
+      "reference": "2 Kings 17:38",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt",
+      "original": "and the covenant that I have made with you you shall not forget; neither shall you revere other gods:",
+      "final": "and the covenant that I have made with you, you shall not forget; neither shall you revere other gods:",
+      "rationale": "Separate the fronted covenant phrase from the subject of the main clause.",
+      "source": "https://biblehub.com/2_kings/17-38.htm"
+    }
+  ],
+  "sourceFilesUpdated": [
+    "original-documents/acts_restorative_translation.txt",
+    "original-documents/exodus_to_ecclesiastes_restorative_translation.txt"
+  ],
+  "archivedPriorEpub": "rendered-documents-history/2026-12-17_194340UTC/the-way-current.epub",
+  "canonicalFallback": {
+    "schemaVersion": 1,
+    "releaseId": "canonical-80bfb902f33c5de5",
+    "canonicalEpubSha256": "80bfb902f33c5de55fc49cfaa262cf533b2788318aa8b9c78807d7fe8e52ebdd",
+    "generatedAt": "2026-12-17T19:43:40Z",
+    "contentSha256": "c33524fa5dbbd7ea251d2d148ac08a0f141fb9c934102a721256206f56deb716",
+    "contentBytes": 30156740,
+    "contentUrl": "https://raw.githubusercontent.com/Wayback-Project/thewaytranslations/main/current-form-documents/mobile-reader/content.json",
+    "source": "canonical-github-fallback",
+    "bookCount": 66,
+    "chapterCount": 1189,
+    "verseSearchCount": 31102
+  },
+  "qa": {
+    "exactWholeBibleDiff": true,
+    "verseRecords": 31102,
+    "bookCount": 66,
+    "chapterCount": 1189,
+    "epubZipXmlLinks": "pass",
+    "onlyExpectedBookMembersChanged": true,
+    "sourceTextReconciled": true
+  },
+  "downstreamStatus": "Website, primary mobile feed, public fallback, and app release pin require separate regeneration and live verification."
+}

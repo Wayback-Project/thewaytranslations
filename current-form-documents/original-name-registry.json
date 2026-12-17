@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "releaseDate": "2026-09-12",
-  "canonicalEpubSha256": "0aece8ec5ec42db11bcadb8982232ea04fa31c552c030eddaaf7a659d7fec359",
+  "canonicalEpubSha256": "80bfb902f33c5de55fc49cfaa262cf533b2788318aa8b9c78807d7fe8e52ebdd",
   "priorCanonicalEpubSha256": "73c3bc73d2da91fed507ee7dd6e1db72f4640847c664cdc4666f4ad065faff50",
   "policy": {
     "bookTitlesChanged": false,

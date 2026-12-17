@@ -143,3 +143,7 @@ Twelve exact corrections across Leviticus, Numbers, Ezra, Job, Psalms, Isaiah, J
 ## 2026-12-18 contextual editorial release
 
 Five contextual corrections in Judges, Job, Isaiah, Ezekiel, and 1 John. Canonical SHA-256: `0aece8ec5ec42db11bcadb8982232ea04fa31c552c030eddaaf7a659d7fec359`. The full Bible-wide audit remains in progress. See `../editor-notes/consistency/2026-12-18-contextual-editorial.md` and `../change-logs/reports/2026-12-18-contextual-editorial.json`.
+
+## 2026-12-18 contextual punctuation release
+
+Two corrections in Acts and 2 Kings. Canonical SHA-256: `80bfb902f33c5de55fc49cfaa262cf533b2788318aa8b9c78807d7fe8e52ebdd`. The full Bible-wide audit remains in progress. See `../editor-notes/consistency/2026-12-18-contextual-punctuation.md` and `../change-logs/reports/2026-12-18-contextual-punctuation.json`.

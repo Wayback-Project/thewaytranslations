@@ -64,3 +64,5 @@ Related records: [whole-Bible audit status](2026-12-14-whole-bible-audit-status.
 ## Subsequent disposition
 
 The five decisions and exact released wording are recorded in [the December 18 release](2026-12-18-contextual-editorial.json) and [editorial notes](../../editor-notes/consistency/2026-12-18-contextual-editorial.md). The remaining ambiguous passages and broader audit still require contextual review.
+
+The additional corpus scan also found two article/punctuation issues. See the [follow-up release](2026-12-18-contextual-punctuation.json) for the exact wording.

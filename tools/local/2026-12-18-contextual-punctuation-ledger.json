@@ -1,0 +1,28 @@
+{
+  "status": "authorized exact finite release",
+  "release": "2026-12-18-contextual-punctuation",
+  "rows": [
+    {
+      "slug": "acts",
+      "chapter": 19,
+      "verse": 2,
+      "reference": "Acts 19:2",
+      "sourceFile": "original-documents/acts_restorative_translation.txt",
+      "original": "He said to them, \"Did you receive the Ruach of Elohim when you believed?\" They said to him, \"No, we haven't even heard that there is a the Ruach of Elohim.\"",
+      "final": "He said to them, \"Did you receive the Ruach of Elohim when you believed?\" They said to him, \"No, we haven't even heard that there is the Ruach of Elohim.\"",
+      "rationale": "Remove the duplicated article.",
+      "source": "https://biblehub.com/acts/19-2.htm"
+    },
+    {
+      "slug": "2-kings",
+      "chapter": 17,
+      "verse": 38,
+      "reference": "2 Kings 17:38",
+      "sourceFile": "original-documents/exodus_to_ecclesiastes_restorative_translation.txt",
+      "original": "and the covenant that I have made with you you shall not forget; neither shall you revere other gods:",
+      "final": "and the covenant that I have made with you, you shall not forget; neither shall you revere other gods:",
+      "rationale": "Separate the fronted covenant phrase from the subject of the main clause.",
+      "source": "https://biblehub.com/2_kings/17-38.htm"
+    }
+  ]
+}
