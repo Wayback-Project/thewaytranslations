@@ -5,8 +5,12 @@ if (!q) { console.log('Usage: npm --prefix tools/surreal-search run query -- "yo
 const DB_URL = process.env.SURREAL_URL || 'http://127.0.0.1:8000/rpc';
 const DB_NS = process.env.SURREAL_NS || 'way';
 const DB_DB = process.env.SURREAL_DB || 'bible';
-const DB_USER = process.env.SURREAL_USER || 'root';
-const DB_PASS = process.env.SURREAL_PASS || 'root';
+const DB_USER = process.env.SURREAL_USER;
+const DB_PASS = process.env.SURREAL_PASS;
+if (!DB_USER || !DB_PASS) {
+  console.error('SURREAL_USER and SURREAL_PASS must be set (no default credentials).');
+  process.exit(1);
+}
 
 function tokens(text){ return text.toLowerCase().replace(/[^a-z0-9\s]/g,' ').split(/\s+/).filter((t)=>t.length>2); }
 function hashEmbedding(text, dim = 64){ const v=new Array(dim).fill(0); for(const t of tokens(text)){ let h=2166136261; for(let i=0;i<t.length;i++){ h ^= t.charCodeAt(i); h = Math.imul(h,16777619);} const j=Math.abs(h)%dim; v[j]+=1;} const norm=Math.sqrt(v.reduce((a,b)=>a+b*b,0))||1; return v.map(x=>x/norm); }

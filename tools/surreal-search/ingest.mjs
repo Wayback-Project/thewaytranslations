@@ -5,8 +5,12 @@ import { Surreal } from 'surrealdb';
 const DB_URL = process.env.SURREAL_URL || 'http://127.0.0.1:8000/rpc';
 const DB_NS = process.env.SURREAL_NS || 'way';
 const DB_DB = process.env.SURREAL_DB || 'bible';
-const DB_USER = process.env.SURREAL_USER || 'root';
-const DB_PASS = process.env.SURREAL_PASS || 'root';
+const DB_USER = process.env.SURREAL_USER;
+const DB_PASS = process.env.SURREAL_PASS;
+if (!DB_USER || !DB_PASS) {
+  console.error('SURREAL_USER and SURREAL_PASS must be set (no default credentials).');
+  process.exit(1);
+}
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 
 const FILES = [
